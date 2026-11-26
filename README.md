@@ -177,21 +177,13 @@ The domain distinction matters: **reporting cleanup is not evidence of behaviora
 
 [Explore the sandbox][metro2] · [Reporting-population generator][metro2-generator] · [Impact, cure and treatment logic][metro2-treatment]
 
-## Data tools and financial-remediation methods
-
-These supporting tools cover data quality, reconciliation and customer remediation.
+## Data quality and reconciliation
 
 **[Forensic Data Integrity][fdi] · Python**  
 Which selected column-level data-fitness issues deserve investigation? Inspect hidden-null screening, scoring assumptions and hypothetical cleanup—not a claim that data have been repaired. [Diagnostic source][fdi-source].
 
 **[Enterprise Reconciliation Reporting][err] · SAS**  
 What changed between datasets? Compare key coverage, schema/type/format and within-key values, with configurable tolerance and normalization logic. [Analyst guide][err-guide] · [Source][err-source].
-
-**[Insurance Coverage Reconciliation][icr] · SAS**  
-How should customer proof and configurable short-gap treatment affect coverage adjustment? Make the date-window methodology inspectable; an adjustment factor is not payment authority. [Coverage logic][icr-source].
-
-**[Financial TVM Optimization][tvm] · SAS**  
-How does an overcharge grow while a customer waits for redress? This SAS example applies daily Treasury rates and compounds accrued interest on account anniversaries. [Calculation source][tvm-source].
 
 I used Enterprise Reconciliation Reporting to compare releases of the Credit Decisioning Strategy Simulator. The simulator’s counteroffer research also informed the design of MSBF.
 
@@ -247,8 +239,6 @@ I use AI to accelerate implementation, testing, documentation and iteration whil
 [cds]: https://github.com/andrew-goad/credit_decisioning_strategy
 [ssf]: https://github.com/andrew-goad/survival-strategy-framework
 [err]: https://github.com/andrew-goad/enterprise-reconciliation-reporting
-[tvm]: https://github.com/andrew-goad/financial-tvm-optimization
-[icr]: https://github.com/andrew-goad/insurance-coverage-reconciliation
 [metro2]: https://github.com/andrew-goad/metro2-remediation-sandbox
 [fdi]: https://github.com/andrew-goad/forensic-data-integrity
 [linkedin]: https://www.linkedin.com/in/andrewrgoad
@@ -274,8 +264,6 @@ I use AI to accelerate implementation, testing, documentation and iteration whil
 [fdi-source]: https://github.com/andrew-goad/forensic-data-integrity/blob/6654869c244e74eaaad9794e3130c6151b9882a2/src/forensic_diagnostic_engine.py
 [err-guide]: https://github.com/andrew-goad/enterprise-reconciliation-reporting/blob/a6f8c2dfeefe24b0489094b5e619fc48fdf7b272/docs/reconciliation_learning_aid.sas
 [err-source]: https://github.com/andrew-goad/enterprise-reconciliation-reporting/blob/a6f8c2dfeefe24b0489094b5e619fc48fdf7b272/src/enterprise_reconciliation_diagnostic.sas
-[icr-source]: https://github.com/andrew-goad/insurance-coverage-reconciliation/blob/9fd3b4dd83aeb9466600656d7b7b1ae5257fba79/src/policy_coverage_reconciliation.sas
-[tvm-source]: https://github.com/andrew-goad/financial-tvm-optimization/blob/81cc82ef88e022830c5ec862c5dcb582380b3ce2/src/high_scale_tvm_engine.sas
 
 [hitl-report]: https://github.com/andrew-goad/andrew-goad/blob/03cbea711f1b3d06ce1b77599286eb700dedb313/Human_in_the_Loop_Analytical_Leadership/Human_in_the_Loop_Analytical_Leadership.pdf
 [hitl-carousel]: https://github.com/andrew-goad/andrew-goad/blob/03cbea711f1b3d06ce1b77599286eb700dedb313/Human_in_the_Loop_Analytical_Leadership/Human_in_the_Loop_Analytical_Leadership_LinkedIn_Carousel.pdf
