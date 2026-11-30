@@ -2,81 +2,53 @@
 
 **Senior analytics and applied data science leader · Consumer credit and risk**
 
-I’ve spent 16+ years in analytics at Wells Fargo, the Office of the Comptroller of the Currency, and the U.S. Census Bureau. I built these two independent portfolios so you can investigate a lending decision the way I do. Start with one borrower, trace the rule and the dollars, then see what changes across the whole portfolio. Both use synthetic data.
+At Wells Fargo, I led analytic product development for the [Collateral Protection Insurance remediation](https://www.consumerfinance.gov/enforcement/actions/wells-fargo-bank-na-2018/) and 15+ additional Consumer Auto efforts representing more than $1 billion in exposure and customer impact. At the Office of the Comptroller of the Currency (OCC), I supported 16 economists in the Credit Risk Analysis division. The authors of [Risks of Long-Term Auto Loans](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3290841) acknowledged my research support in the *Journal of Credit Risk*.
+
+This portfolio brings my banking experience and my work with AI together. I built six tools that let you design custom synthetic credit portfolios, test lending policy, forecast repayment, reconstruct a borrower’s credit history after a bank error, and trace portfolio results to the records and strategy behind them.
+
+[Two-page résumé](https://github.com/andrew-goad/andrew-goad/blob/main/Andrew_R_Goad_Senior_Analytics_Applied_Data_Science_Resume.pdf) · [Recommendation letters](https://github.com/andrew-goad/andrew-goad/blob/main/Andrew_R_Goad_Recommendation_Letters.pdf) · [Performance review summary](https://github.com/andrew-goad/andrew-goad/blob/main/Andrew_R_Goad_Performance_Review_Summary.pdf)
+
+[Open my interactive portfolio](https://andrew-goad.github.io/) · [Run a tool](https://andrew-goad.github.io/#run) · [LinkedIn](https://www.linkedin.com/in/andrewrgoad)
 
 <a name="featured-work"></a>
+## Pick a project
 
-**[Explore merchant financing and repayment][msbf-paper]** · **[Explore consumer credit strategy][cds-explorer]**
+1.95M credit decisions across 39 baseline / challenger policy runs. 29,750 merchant cash advance applications and lifecycle daily active monitoring. 873,193 account-months in the 25,000-account credit furnishing remediation study.
+
+The teaching cases open in your browser. The run guides show the inputs, software and outputs for a new analysis.
+
+### Lending decisions and customer treatment
 
 <a name="msbf"></a>
-
-## Merchant Sales-Based Financing
-
-A business needs $146,600 to repair its equipment. How long will it take to repay an advance from a share of daily sales? Follow its balance through a recession scenario, change a day’s sales in the repayment calculator, or trace a payment from the contract to the ledger and SQL. Five completed studies let you compare funding and repayment. The Windows GUI lets you change financing rules and run your own experiment.
-
-In a separate 25,000-merchant study, the share of funded businesses still owing on day 120 fell from **5.27% to 4.28%** under stress. Among the **same 1,005 businesses** financed in both scenarios, the number still owing rose **from 36 to 43**. A lender can use those two views to see how a change in who gets funded affects the apparent repayment result.
-
-[Compare the funded portfolios][msbf-outcomes] · [Run a Windows experiment][msbf-gui] · [Inspect the code and evidence][msbf-code]
-
-<a name="cds"></a>
-
-## Credit Decisioning Strategy Simulator
-
-Would you approve a $12,839.56 auto loan? Follow the applicant from income and monthly payment to a credit decision and modeled loss. Then look up any of **50,000 applicants across 39 recorded runs**. The worked cases show the math behind approvals, reviews, and counteroffers. The portfolio comparisons show who gained an offer, who lost one, and whose offer changed size.
-
-In one comparison on standard requests, a change in counteroffer rules produced **589 more offers and $187.54 million less credit offered**. That is a tradeoff a credit team can examine before choosing a policy to pilot. Compare the saved experiments in your browser, or use the two PostgreSQL programs to test a policy of your own.
-
-[Explore the portfolio findings][cds-findings] · [Run a new SQL experiment][cds-parameters] · [Inspect the code and evidence][cds-code]
-
-<a name="professional-foundation"></a>
-
-## Experience behind the work
-
-- **Wells Fargo · Executive Director, Senior Lead Analytics Consultant.** I owned Consumer Auto remediation analytics for programs representing **$1B+ in exposure and customer impact**, including Collateral Protection Insurance. I led 15+ additional remediation workstreams and brought treatment recommendations to senior decision makers.
-- **Office of the Comptroller of the Currency · Research Analyst.** I built and validated 875,516 loan histories for economists studying long-term auto-loan risk and pricing, and supported bank examination teams evaluating stress projections.
-- **U.S. Census Bureau · Survey Statistician.** I coordinated a six-analyst nightly survey workflow and built tools that helped teams decide which missing responses and data discrepancies to investigate first.
-
-I call my approach **No Cold Handoffs**. A colleague taking over a decision should be able to find the rule, reproduce the calculation, and explain what it means for the customer.
-
-[Résumé][resume] · [LinkedIn][linkedin] · [Recommendation letters][letters]
-
-<details>
-<summary>More of my work</summary>
-
-<a name="leadership-method"></a>
-<a name="chat-continuity"></a>
-
-**Analytical leadership** · [How I direct and validate AI-assisted work][leadership] · [How I carried credit policy requirements across a project handoff][handoff]
-
 <a name="msbf-tableau"></a>
 <a name="msbf-power-bi"></a>
 <a name="mci-presentation"></a>
-<a name="cds-power-bi"></a>
+- **[Merchant Sales-Based Financing](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/)**. Set terms for an advance repaid from a share of daily sales. Test what the merchant can afford and the lender can earn, then follow the payments under stress. A [$146,600 advance](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/#750b/repayment) paid off on day 111 in the baseline economy. Under stress, $3,743 remained on day 120. [Run a counteroffer experiment](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/operator-experiment.html). [View the Power BI and Tableau reporting chapter](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/#25000/reports).
 
-**Reporting** · [Merchant financing in Tableau and Power BI][msbf-reports] · [Consumer credit application model validation in Power BI][cds-bi]
+<a name="cds"></a>
+<a name="cds-power-bi"></a>
+- **[Credit Decisioning Strategy Simulator](https://andrew-goad.github.io/credit_decisioning_strategy/)**. Design your own baseline and challenger policies for five lending products. Change risk limits, affordability tests or counteroffer rules and compare the offers on identical applications. One challenger made [589 more offers](https://andrew-goad.github.io/credit_decisioning_strategy/?comparison=CG18#portfolio) while reducing total principal offered by $187.54 million following tighter product sizing limits. [Set up a policy comparison](https://andrew-goad.github.io/credit_decisioning_strategy/#parameter-guides). [Open the model-validation Power BI workbook](https://github.com/andrew-goad/credit_decisioning_strategy/blob/65e7cc84528008ea40c6f9bb70a02745df592f4c/Module_1_Synthetic_Application_%26_Risk_Modeling_Engine/v2.0/tests/Module1_V1_V2_Release_Validation.pbix).
+
+<a name="domain-tools"></a>
+- **[Metro 2 Remediation Sandbox](https://andrew-goad.github.io/metro2-remediation-sandbox/)**. After a bank error, use payment history profile (PHP) records to decide which months to correct or preserve, when to propose deleting a tradeline and what evidence would close the case. For [account 24064](https://andrew-goad.github.io/metro2-remediation-sandbox/scale/index.html#account=24064), a two-month error led to five proposed monthly corrections. The bank still needed evidence of recovery. [Run a remediation study](https://andrew-goad.github.io/metro2-remediation-sandbox/run.html).
+
+<a name="forecasting-version-control-and-data-quality"></a>
+
+### Forecasting, data reconciliation and data quality
 
 <a name="ssf"></a>
-<a name="domain-tools"></a>
+- **[Survival Strategy Framework](https://andrew-goad.github.io/survival-strategy-framework/)**. Forecast time to payoff, failure or another event, keeping the observed history of cases still open. Test predictions against outcomes on cases the model has never seen. Strike three. Pittsburgh had one challenge left. [Should Nick Gonzales challenge or save it?](https://andrew-goad.github.io/survival-strategy-framework/docs/showcase/abs-replay.html) If he passed, the model put the chance of a more valuable call to overturn later at 39%. That opportunity followed 29% of comparable passes in later games. [Build a study from a CSV](https://andrew-goad.github.io/survival-strategy-framework/docs/showcase/input-guide.html).
 
-**Other projects** · [Customer retention and survival modeling][survival] · [Credit reporting and remediation][metro] · [Data reconciliation in SAS][sas]
+- **[Enterprise Reconciliation Reporting](https://andrew-goad.github.io/enterprise-reconciliation-reporting/)**. Match two versions of a dataset by account or transaction. Trace a difference to the fields that changed. In a policy audit, replay a rule to test whether it explains the decision. In a credit-policy replay, smaller rounding steps put offers within existing limits for [65 declined applications](https://andrew-goad.github.io/enterprise-reconciliation-reporting/campaign-insights.html#engine-quality). [Use your own files](https://andrew-goad.github.io/enterprise-reconciliation-reporting/run-your-own.html).
 
-</details>
+- **[Forensic Data Integrity](https://andrew-goad.github.io/forensic-data-integrity/)**. Profile each field, investigate blanks and check which records belong in the denominator. Apply the same checks to a local file in your browser. During a New York blizzard, [51% of flights with arrival-delay data](https://github.com/andrew-goad/forensic-data-integrity/tree/main/examples/public_story) were on time. Across all 930 scheduled flights, the figure was 25%. [Score a local CSV](https://andrew-goad.github.io/forensic-data-integrity/#run).
 
-[msbf-paper]: https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/
-[msbf-outcomes]: https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/#25000/outcomes
-[msbf-gui]: https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/#750b/experiment
-[msbf-code]: https://github.com/andrew-goad/merchant-sales-based-financing-strategy-simulator
-[msbf-reports]: https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/#25000/reports
-[cds-explorer]: https://andrew-goad.github.io/credit_decisioning_strategy/
-[cds-findings]: https://andrew-goad.github.io/credit_decisioning_strategy/#findings
-[cds-parameters]: https://andrew-goad.github.io/credit_decisioning_strategy/#parameter-guides
-[cds-code]: https://github.com/andrew-goad/credit_decisioning_strategy/blob/main/PROJECT_ARTIFACT_MAP.md
-[cds-bi]: https://github.com/andrew-goad/credit_decisioning_strategy/blob/65e7cc84528008ea40c6f9bb70a02745df592f4c/Module_1_Synthetic_Application_%26_Risk_Modeling_Engine/v2.0/tests/Module1_V1_V2_Release_Validation.pbix
-[resume]: https://github.com/andrew-goad/andrew-goad/blob/main/Andrew_R_Goad_Senior_Analytics_Applied_Data_Science_Resume.pdf
-[linkedin]: https://www.linkedin.com/in/andrewrgoad
-[letters]: https://github.com/andrew-goad/andrew-goad/blob/main/Andrew_R_Goad_Recommendation_Letters.pdf
-[leadership]: https://github.com/andrew-goad/andrew-goad/blob/main/Human_in_the_Loop_Analytical_Leadership/Human_in_the_Loop_Analytical_Leadership.pdf
-[handoff]: https://github.com/andrew-goad/andrew-goad/blob/main/When_the_Chat_Ends_the_Work_Continues/When_the_Chat_Ends_Case_Study.pdf
-[survival]: https://github.com/andrew-goad/survival-strategy-framework
-[metro]: https://github.com/andrew-goad/metro2-remediation-sandbox
-[sas]: https://github.com/andrew-goad/enterprise-reconciliation-reporting
+<a name="leadership-method"></a>
+<a name="chat-continuity"></a>
+## What I check before release
+
+I call my approach **No Cold Handoffs**. The next analyst should be able to trace the logic, rerun the controls and explain what the result means. I set the requirements, build decision engines that surface quality checks and data-driven narratives as they run, and ask independent AI reviewers to look for cases where the rules break down. I check their findings against the underlying records and make the final release decision.
+
+- [Human-in-the-Loop Analytical Leadership](https://github.com/andrew-goad/andrew-goad/blob/main/Human_in_the_Loop_Analytical_Leadership/Human_in_the_Loop_Analytical_Leadership.pdf). Why I challenged the timing of repayment alerts and how I checked the correction against the same funded accounts.
+- [When the Chat Ends, the Work Continues](https://github.com/andrew-goad/andrew-goad/blob/main/When_the_Chat_Ends_the_Work_Continues/When_the_Chat_Ends_Case_Study.pdf). How I carried credit-policy decisions between chats and used a separate review to recover a missing same-data check.
+- [How to Use AI to Streamline Your Job Search](https://github.com/andrew-goad/andrew-goad/blob/main/How_to_Use_AI_to_Streamline_Your_Job_Search/How_to_Use_AI_to_Streamline_Your_Job_Search.pdf). A workflow you can run with an approved career brief and two employer boards. You review the files and own the submission. [Get the reusable prompts](https://github.com/andrew-goad/andrew-goad/blob/main/How_to_Use_AI_to_Streamline_Your_Job_Search/AI_Job_Search_Copy_Paste_Prompts.txt).
