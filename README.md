@@ -2,13 +2,13 @@
 
 **Senior analytics and applied data science leader · Consumer credit and risk**
 
+[Open my interactive portfolio](https://andrew-goad.github.io/) · [Run a tool](https://andrew-goad.github.io/#run)
+
 At Wells Fargo, I led analytic product development for the [Collateral Protection Insurance remediation](https://www.consumerfinance.gov/enforcement/actions/wells-fargo-bank-na-2018/) and 15+ additional Consumer Auto efforts representing more than $1 billion in exposure and customer impact. At the Office of the Comptroller of the Currency (OCC), I supported 16 economists in the Credit Risk Analysis division. The authors of [Risks of Long-Term Auto Loans](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3290841) acknowledged my research support in the *Journal of Credit Risk*.
 
 This portfolio brings my banking experience and my work with AI together. I built six tools that let you design custom synthetic credit portfolios, test lending policy, forecast repayment, reconstruct a borrower’s credit history after a bank error, and trace portfolio results to the records and strategy behind them.
 
-[Two-page résumé](https://github.com/andrew-goad/andrew-goad/blob/main/Andrew_R_Goad_Senior_Analytics_Applied_Data_Science_Resume.pdf) · [Recommendation letters](https://github.com/andrew-goad/andrew-goad/blob/main/Andrew_R_Goad_Recommendation_Letters.pdf) · [Performance review summary](https://github.com/andrew-goad/andrew-goad/blob/main/Andrew_R_Goad_Performance_Review_Summary.pdf)
-
-[Open my interactive portfolio](https://andrew-goad.github.io/) · [Run a tool](https://andrew-goad.github.io/#run) · [LinkedIn](https://www.linkedin.com/in/andrewrgoad)
+[Two-page résumé](https://github.com/andrew-goad/andrew-goad/blob/main/Andrew_R_Goad_Senior_Analytics_Applied_Data_Science_Resume.pdf) · [Recommendation letters](https://github.com/andrew-goad/andrew-goad/blob/main/Andrew_R_Goad_Recommendation_Letters.pdf) · [Performance review summary](https://github.com/andrew-goad/andrew-goad/blob/main/Andrew_R_Goad_Performance_Review_Summary.pdf) · [LinkedIn](https://www.linkedin.com/in/andrewrgoad)
 
 <a name="featured-work"></a>
 ## Pick a project
