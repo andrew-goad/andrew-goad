@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "repository": "andrew-goad/andrew-goad",
+  "curated_guide": "https://andrew-goad.github.io/portfolio/ai-evidence.html",
+  "excluded_current_tree_prefixes": [
+    "Chat_History/",
+    "docs/project_history/"
+  ],
+  "comparison": "case-folded exact path segments, also after URL decoding; no generic history keyword",
+  "retained": [
+    "analytical daily/account/source histories",
+    "narration transcripts and captions",
+    "technical SQL, data, guides, notices, licenses",
+    "individually reviewed curated excerpts and presentations"
+  ],
+  "separate_review": [
+    "PDF annotations/attachments",
+    "compressed archives",
+    "previous Git commits/tags/source archives",
+    "uploaded release assets",
+    "shared links/forks/caches"
+  ],
+  "authority": "Private P3 proposal only; publication and historical withdrawal require owner action."
+}
